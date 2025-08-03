@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Sharma | Sr. Software Engineer</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      transition: transform 0.3s ease;
+      box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 bg-white shadow z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Rahul Sharma</h1>
+      <nav>
+        <ul class="flex space-x-4 font-medium">
+          <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+          <li><a href="#experience" class="hover:text-indigo-600">Experience</a></li>
+          <li><a href="#projects" class="hover:text-indigo-600">Projects</a></li>
+          <li><a href="#skills" class="hover:text-indigo-600">Skills</a></li>
+          <li><a href="#education" class="hover:text-indigo-600">Education</a></li>
+          <li><a href="#awards" class="hover:text-indigo-600">Awards</a></li>
+          <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="h-screen bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white flex items-center justify-center">
+    <div class="text-center" data-aos="fade-up">
+      <h1 class="text-5xl font-bold mb-4">Hi, I'm Rahul Sharma</h1>
+      <p class="text-xl mb-6">Sr. Software Engineer | Ruby on Rails Expert</p>
+      <a href="#contact" class="bg-white text-indigo-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">Contact Me</a>
+    </div>
+  </section>
+
+<!-- About Me Section with Photo -->
+<section id="about" class="py-16 px-6 bg-gray-100" data-aos="fade-right">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+    <div class="text-center md:text-left">
+      <img src="rahul.jpeg" alt="Rahul Sharma" class="mx-auto md:mx-0 rounded-full shadow-lg mb-4 w-48 h-48 object-cover">
+    </div>
+    <div>
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+      <p class="text-lg text-gray-700 mb-4">
+        Hello! I'm Rahul Sharma, a Senior Software Engineer with a passion for building robust, scalable, and elegant web applications. With over 9 years of experience, I specialize in Ruby on Rails and JavaScript technologies and bring a strong understanding of backend architecture, database optimization, and API design.
+      </p>
+      <p class="text-lg text-gray-700 mb-4">
+        Throughout my career, I’ve worked in fast-paced startup environments and enterprise teams, taking ownership of complex systems from the ground up. I’ve led teams, mentored junior developers, and contributed to mission-critical systems with thousands of daily users.
+      </p>
+      <p class="text-lg text-gray-700">
+        I’m a believer in clean code, agile development, continuous learning, and above all, teamwork. Whether it’s scaling a platform for 100k+ users or debugging a tricky production issue, I thrive on solving challenging problems and delivering real value through technology.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="py-16 px-6" data-aos="fade-left">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6">Experience</h2>
+
+    <div class="space-y-8">
+      <div>
+        <h3 class="text-xl font-semibold">Senior Software Engineer – Quincus</h3>
+        <p class="text-sm text-gray-500">Remote, India · Sept 2022 – Present</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Scaled platform for 100,000+ daily visits with high availability architecture.</li>
+          <li>Developed critical modules including admin dashboards, authentication, and pricing logic.</li>
+          <li>Led a team of developers, performed code reviews, and promoted best practices.</li>
+          <li>Worked closely with PMs and QA for on-time delivery and quality assurance.</li>
+          <li>Optimized PostgreSQL queries and database schema for better performance.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold">Engineering Team Lead – Fraazo</h3>
+        <p class="text-sm text-gray-500">Mumbai · Mar 2022 – Jul 2022</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Managed the entire order lifecycle system for an e-commerce grocery platform.</li>
+          <li>Scaled systems to support 50,000+ daily visits using optimized architecture.</li>
+          <li>Planned and conducted daily standups, retrospectives, and pair programming sessions.</li>
+          <li>Mentored junior developers and enforced clean code and agile methodologies.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold">Senior Software Engineer – PlanSource</h3>
+        <p class="text-sm text-gray-500">Bangalore · Jan 2021 – Mar 2022</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Worked on admin functionality, benefits configuration, and eligibility assignment logic.</li>
+          <li>Focused on performance tuning and database normalization for HR modules.</li>
+          <li>Participated in all SCRUM ceremonies and followed CI/CD pipelines.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold">Senior Software Engineer – Knowlarity</h3>
+        <p class="text-sm text-gray-500">Gurugram · Sept 2019 – Jan 2021</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Sole developer for Tentacle – a lead management system with outbound calling.</li>
+          <li>Handled complete lifecycle from requirement gathering to deployment and support.</li>
+          <li>Practiced TDD extensively, ensuring test coverage and reliability.</li>
+          <li>Worked closely with clients and support teams to handle real-time production issues.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold">Software Engineer – Jombay</h3>
+        <p class="text-sm text-gray-500">Pune · Feb 2018 – Aug 2019</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Refactored legacy monolithic application into microservice-based architecture.</li>
+          <li>Led development of Talent Assessment platform with 10,000+ daily users.</li>
+          <li>Integrated VueJS front-end with backend APIs and migrated Rails 4 to 5.</li>
+          <li>Automated analytics generation saving hours of manual effort.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold">Software Engineer – Neosoft</h3>
+        <p class="text-sm text-gray-500">Pune · Jul 2015 – Jan 2018</p>
+        <ul class="list-disc list-inside mt-2 text-gray-700">
+          <li>Built foundational knowledge in Ruby on Rails, JavaScript, and frontend technologies.</li>
+          <li>Worked on small-scale gaming web apps, contributing across front and back end.</li>
+          <li>Practiced test-driven development and continuous deployment.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 px-6 bg-gray-100" data-aos="zoom-in">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6">Projects</h2>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          Quincus
+          <a href="https://www.quincus.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">Transportation and logistics software offering integration connectors, logistics management, and transparent shipment lifecycle in a centralized dashboard. I worked on multiple core modules including admin interface, pricing, and shipment lifecycle management.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          Tentacle (Knowlarity)
+          <a href="https://www.knowlarity.com/voice/telesales-lead-management" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">A lead management system allowing contact uploads, team creation, call tracking, and productivity analysis through powerful reporting features. Handled entire development, deployment, and support as sole engineer.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          Fraazo
+          <a href="https://www.fraazo.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">Online grocery platform for fresh fruits and vegetables. Led the store tech team responsible for the entire order lifecycle – from placement to fulfillment and performance tuning of core services.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          PlanSource Benefits
+          <a href="https://www.plansource.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">Benefits management platform enabling automated configuration and assignment of employee benefits. Focused on scalability, modularity, and API-driven development for performance optimization.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          Talent Assessment (Jombay)
+          <a href="https://www.jombay.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">A modern HR tool for personalized employee assessment and growth tracking. Migrated codebase from Rails 4 to 5, integrated VueJS, and implemented analytics automation saving multiple hours per day for operations.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          URUP
+          <a href="https://www.urup.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">Interactive communication platform enabling user engagement and data tracking in low-bandwidth markets. Built early versions for customer feedback collection and micro-surveys with a lightweight Ruby on Rails backend.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded">
+        <h4 class="font-semibold text-lg flex items-center justify-between">
+          Fluid Robotics
+          <a href="https://www.fluidrobotics.com" target="_blank" class="text-indigo-600 text-sm ml-2">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </h4>
+        <p class="text-sm text-gray-600">Web portal for managing robotic inspections of drainage pipelines. Robots collected images and videos of internal pipe conditions and uploaded them for user review through the portal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 px-6" data-aos="fade-up">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6">Skills</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-gray-700">
+      <div>
+        <h4 class="font-semibold text-lg mb-2">Languages & Frameworks</h4>
+        <ul class="list-disc list-inside">
+          <li>Ruby, JRuby</li>
+          <li>Ruby on Rails</li>
+          <li>JavaScript, TypeScript</li>
+          <li>ReactJS, VueJS</li>
+          <li>HTML, CSS, SCSS</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg mb-2">Databases & Infrastructure</h4>
+        <ul class="list-disc list-inside">
+          <li>PostgreSQL, MySQL, MongoDB</li>
+          <li>Redis, Elasticsearch</li>
+          <li>Docker, Kubernetes</li>
+          <li>AWS (S3, EC2, RDS)</li>
+          <li>Nginx, Puma</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg mb-2">Development & Tools</h4>
+        <ul class="list-disc list-inside">
+          <li>Git, GitHub, Bitbucket</li>
+          <li>RSpec, Capybara, TDD</li>
+          <li>CI/CD (GitHub Actions, CircleCI)</li>
+          <li>Jira, Trello, SCRUM/Agile</li>
+          <li>VSCode, RubyMine</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg mb-2">API & Communication</h4>
+        <ul class="list-disc list-inside">
+          <li>RESTful APIs, GraphQL</li>
+          <li>WebSockets, JSON, AJAX</li>
+          <li>Kafka, Sidekiq, Delayed Job</li>
+          <li>OAuth, JWT, Devise</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold text-lg mb-2">Soft Skills & Others</h4>
+        <ul class="list-disc list-inside">
+          <li>Team Leadership</li>
+          <li>Mentoring & Code Reviews</li>
+          <li>Requirement Gathering</li>
+          <li>Performance Optimization</li>
+          <li>Production Support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Education -->
+  <section id="education" class="py-16 px-6 bg-gray-100" data-aos="fade-right">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4">Education</h2>
+      <ul class="list-disc ml-5 text-gray-700">
+        <li><strong>MCA</strong> – University of Pune (2015) – 64.03%</li>
+        <li><strong>BCA</strong> – Jiwaji University (2012) – 66%</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Awards -->
+  <section id="awards" class="py-16 px-6" data-aos="fade-left">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4">Awards</h2>
+      <ul class="list-disc ml-5 text-gray-700">
+        <li>🏆 TechGig Code Gladiators – Top Coder</li>
+        <li>🥈 C++ Project Presentation – 2nd Place</li>
+        <li>🥇 Science Competition – 1st Place</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+<section id="contact" class="py-16 px-6 bg-gray-100" data-aos="fade-up">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-4">Contact Me</h2>
+    <p class="mb-6">I’m open to freelance, collaboration, and full-time roles.</p>
+    <p>
+      <i class="fas fa-envelope mr-2"></i>
+      <a href="mailto:rahulsharmadholpur40@gmail.com" class="text-indigo-600 hover:underline">rahulsharmadholpur40@gmail.com</a>
+    </p>
+    <p>
+      <i class="fas fa-phone mr-2"></i>
+      <a href="tel:+919545225923" class="text-indigo-600 hover:underline">+91 9545225923</a>
+    </p>
+    <div class="mt-4 space-x-4">
+      <a href="https://linkedin.com/in/rahul-sharma-075a8781" class="text-blue-600"><i class="fab fa-linkedin fa-2x"></i></a>
+      <a href="https://github.com/rahul8sharma" class="text-gray-800"><i class="fab fa-github fa-2x"></i></a>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-white border-t mt-12">
+    <p class="text-sm">&copy; 2025 Rahul Sharma. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
